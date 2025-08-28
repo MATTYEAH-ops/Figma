@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard – Prototipo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">🏷️</div>
+        <strong>Matías Mercier</strong>
+      </div>
+      <div class="side-section">
+        <div class="side-title">Favoritos</div>
+        <nav class="side-list">
+          <a class="side-item" href="#"><span>Visualización</span></a>
+          <a class="side-item" href="#"><span>Proyectos Aplicados</span></a>
+        </nav>
+      </div>
+      <div class="side-section">
+        <div class="side-title">Paneles</div>
+        <nav class="side-list">
+          <a class="side-item active" href="#">🏠 <span>CASA</span></a>
+          <a class="side-item" href="#">🛒 <span>eCommerce</span></a>
+          <a class="side-item" href="#">📁 <span>Proyectos</span></a>
+          <a class="side-item" href="#">📊 <span>Reportes</span></a>
+        </nav>
+      </div>
+      <div class="side-section">
+        <div class="side-title">Páginas</div>
+        <nav class="side-list">
+          <a class="side-item" href="#">👤 <span>Perfil de Usuario</span></a>
+          <a class="side-item" href="#">📈 <span>Visualización</span></a>
+          <a class="side-item" href="#">📁 <span>Proyectos</span></a>
+          <a class="side-item" href="#">🪄 <span>Campañas</span></a>
+          <a class="side-item" href="#">📄 <span>Documentos</span></a>
+          <a class="side-item" href="#">👥 <span>Seguidores</span></a>
+          <a class="side-item" href="#">⚙️ <span>Cuenta</span></a>
+          <a class="side-item" href="#">🏢 <span>Corporativo</span></a>
+          <a class="side-item" href="#">📰 <span>Blog</span></a>
+          <a class="side-item" href="#">🌐 <span>Social</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumbs">Hoy ▸ <b>Predeterminado</b></div>
+        <div class="search">
+          <input placeholder="Buscar…"/>
+        </div>
+        <div class="actions">
+          <button class="icon-btn">⌘</button>
+          <button class="icon-btn">🔔</button>
+          <button class="icon-btn">😊</button>
+        </div>
+      </header>
+      <section class="content">
+        <div class="grid-a">
+          <div class="kpis">
+            <div class="card kpi"><div class="label">Vistas</div><div class="value">721K</div><div class="trend">▲ +11.01%</div></div>
+            <div class="card kpi"><div class="label">Visitas</div><div class="value">367K</div><div class="trend" style="color:#ffd18b">— 0.03%</div></div>
+            <div class="card kpi"><div class="label">Usuarios Nuevos</div><div class="value">1,156</div><div class="trend">▲ +15.03%</div></div>
+            <div class="card kpi"><div class="label">Usuarios Activos</div><div class="value">239K</div><div class="trend">▲ +6.08%</div></div>
+          </div>
+          <div class="two-cols">
+            <div class="card panel chart-card"><div class="title">Usuarios Totales • Esta semana vs Anterior</div><canvas id="lineChart"></canvas></div>
+            <div class="card panel"><div class="title">Tráfico por Sitio Web</div><div class="list" id="siteTraffic"></div></div>
+          </div>
+          <div class="two-cols">
+            <div class="card panel chart-card"><div class="title">Tráfico de Accesos por Dispositivo</div><canvas id="barChart"></canvas></div>
+            <div class="card panel chart-card"><div class="title">Tráfico por localización</div><canvas id="donutChart"></canvas><div class="list" id="legendLoc"></div></div>
+          </div>
+          <div class="card panel marketing">
+            <div><div class="title">Área de Marketing</div><p>Breve estado de campañas.</p></div>
+            <div><div class="title">Proyectos Totales</div><p>Sigue el progreso de cada sprint.</p></div>
+          </div>
+        </div>
+        <aside class="sidebar-right">
+          <div class="card panel"><div class="title">Notifications</div><div class="notif"><span class="dot"></span><div><b>Tú tienes notificaciones.</b><br><small>Justo ahora</small></div></div><div class="notif"><span class="dot" style="background:#ffd18b"></span><div><b>Usuarios nuevos registrados</b><br><small>Hace 59 minutos</small></div></div></div>
+          <div class="card panel"><div class="title">Activos</div><div class="people"><div class="person"><div class="avatar">Y</div><div><b>Yo</b><br><small>Justo ahora</small></div></div><div class="person"><div class="avatar">C</div><div><b>Carlos</b><br><small>Hace 59 minutos</small></div></div><div class="person"><div class="avatar">J</div><div><b>Jason</b><br><small>Hace 1-2 horas</small></div></div><div class="person"><div class="avatar">W</div><div><b>Wilson</b><br><small>Hoy</small></div></div></div></div>
+          <div class="card panel"><div class="title">Contactos</div><div class="people"><div class="person"><div class="avatar">A</div><div><b>Ariana</b><br><small>Marketing</small></div></div><div class="person"><div class="avatar">J</div><div><b>Jhonathan</b><br><small>PM</small></div></div><div class="person"><div class="avatar">C</div><div><b>Carlitos</b><br><small>Soporte</small></div></div><div class="person"><div class="avatar">B</div><div><b>Brian</b><br><small>Ventas</small></div></div></div></div>
+        </aside>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

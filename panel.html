@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Panel — Orden de lista</title>
+<link rel="stylesheet" href="stylepanel.css">
+</head>
+<body>
+<div class="app">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">S</div>
+      <strong>Matias Mercier</strong>
+    </div>
+
+    <div class="side-title">Favoritos</div>
+    <nav class="nav">
+      <a class="item" href="#">Visualización</a>
+      <a class="item" href="#">Proyectos</a>
+    </nav>
+
+    <div class="side-title">Paneles</div>
+    <nav class="nav">
+      <a class="item" href="#">📊 Reportes</a>
+      <a class="item" href="#">🛒 eCommerce</a>
+      <a class="item" href="#">📁 Proyectos</a>
+    </nav>
+
+    <div class="side-title">Pages</div>
+    <nav class="nav">
+      <a class="item" href="#">👤 Perfil de Usuario</a>
+      <a class="item" href="#">📈 Visualización</a>
+      <a class="item" href="#">🗂 Proyectos</a>
+      <a class="item" href="#">🎯 Campañas</a>
+      <a class="item" href="#">📄 Documentación</a>
+      <a class="item" href="#">👥 Seguidores</a>
+      <a class="item" href="#">⚙️ Cuenta</a>
+      <a class="item" href="#">🏢 Corporativo</a>
+      <a class="item" href="#">📰 Blog</a>
+      <a class="item" href="#">🌐 Social</a>
+    </nav>
+
+    <div style="margin-top:auto; padding:16px 10px; color:#98a0ad; font-size:12px">© 2023 SnowUI</div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="crumbs">📁 <span>Paneles</span> / <b>Predeterminado</b></div>
+      <div style="display:flex; align-items:center; gap:10px">
+        <div class="search"><input placeholder="Buscar" /><span style="color:#a5acb8">⌘/</span></div>
+        <div class="actions">
+          <div class="icon">☀️</div>
+          <div class="icon">🔔</div>
+          <div class="icon">🧑</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Paper -->
+    <section class="content">
+      <div class="paper">
+        <div class="head">
+          <div class="title">Orden de lista</div>
+          <div class="tools">
+            <button class="btn primary">＋ Nuevo</button>
+            <button class="btn icon" title="Filtro">⛃</button>
+            <button class="btn icon" title="Orden">⇅</button>
+          </div>
+        </div>
+
+        <div style="padding:12px 16px; border-bottom:1px solid var(--line); display:flex; gap:10px; align-items:center">
+          <label class="check"><input id="checkAll" type="checkbox"><i></i></label>
+          <div style="margin-left:auto; width:220px">
+            <div class="search" style="width:100%"><input id="quickSearch" placeholder="BUSCAR" /></div>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="overflow:auto">
+          <table class="table" id="orders">
+            <thead>
+              <tr>
+                <th style="width:44px"></th>
+                <th>Order ID</th>
+                <th>User</th>
+                <th>Proyecto</th>
+                <th>Address</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th style="width:60px"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Filas (dummy) -->
+              <tr>
+                <td><label class="check"><input type="checkbox"><i></i></label></td>
+                <td>#CM9801</td>
+                <td><div class="user"><span class="ava n1">N</span> Natalia</div></td>
+                <td>Página de Carga</td>
+                <td>Dirección</td>
+                <td>Just now</td>
+                <td><span class="status s-inprogress"><span class="dot"></span>In Progress</span></td>
+                <td class="row-tools">
+                  <details class="menu">
+                    <summary><button aria-label="menu">⋯</button></summary>
+                    <ul>
+                      <li><a href="#">Ver</a></li>
+                      <li><a href="#">Editar</a></li>
+                      <li><a href="#">Eliminar</a></li>
+                    </ul>
+                  </details>
+                </td>
+              </tr>
+              <tr>
+                <td><label class="check"><input type="checkbox"><i></i></label></td>
+                <td>#CM9802</td>
+                <td><div class="user"><span class="ava n2">K</span> Katerine</div></td>
+                <td>CRM páginas</td>
+                <td>Larry San Francisco</td>
+                <td>A minute ago</td>
+                <td><span class="status s-complete"><span class="dot"></span>Complete</span></td>
+                <td class="row-tools">
+                  <details class="menu"><summary><button>⋯</button></summary>
+                    <ul><li><a href="#">Ver</a></li><li><a href="#">Editar</a></li><li><a href="#">Eliminar</a></li></ul>
+                  </details>
+                </td>
+              </tr>
+              <tr>
+                <td><label class="check"><input type="checkbox"><i></i></label></td>
+                <td>#CM9803</td>
+                <td><div class="user"><span class="ava n3">J</span> Jonathan</div></td>
+                <td>Proyecto cliente</td>
+                <td>Bagwell Avenue Ocala</td>
+                <td>1 hour ago</td>
+                <td><span class="status s-pending"><span class="dot"></span>Pending</span></td>
+                <td class="row-tools">
+                  <details class="menu"><summary><button>⋯</button></summary>
+                    <ul><li><a href="#">Ver</a></li><li><a href="#">Editar</a></li><li><a href="#">Eliminar</a></li></ul>
+                  </details>
+                </td>
+              </tr>
+              <tr>
+                <td><label class="check"><input type="checkbox"><i></i></label></td>
+                <td>#CM9804</td>
+                <td><div class="user"><span class="ava n4">C</span> Carlitos</div></td>
+                <td>Admin Dashboard</td>
+                <td>Washburn Baton Rouge</td>
+                <td>Yesterday</td>
+                <td><span class="status s-approved"><span class="dot"></span>Approved</span></td>
+                <td class="row-tools">
+                  <details class="menu"><summary><button>⋯</button></summary>
+                    <ul><li><a href="#">Ver</a></li><li><a href="#">Editar</a></li><li><a href="#">Eliminar</a></li></ul>
+                  </details>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="foot">
+          <div class="pager">
+            <button class="page" id="prev">‹</button>
+            <button class="page active">1</button>
+            <button class="page">2</button>
+            <button class="page">3</button>
+            <button class="page">4</button>
+            <button class="page">5</button>
+            <button class="page" id="next">›</button>
+          </div>
+          <div style="color:var(--muted)">Mostrando 1–4 de 4</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="appanel.js"></script>
+
+</body>
+</html>
